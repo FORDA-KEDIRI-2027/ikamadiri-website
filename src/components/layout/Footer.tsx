@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Instagram, Mail, MapPin } from "lucide-react";
+import { AtSign, Mail, MapPin } from "lucide-react";
 import { navLinks, siteConfig } from "@/data/site";
 
 export function Footer() {
@@ -42,7 +42,7 @@ export function Footer() {
               <span>Kediri &amp; Kampus ITS Sukolilo, Surabaya</span>
             </li>
             <li className="flex items-center gap-2">
-              <Instagram className="h-4 w-4 shrink-0 text-brand-accent" />
+              <AtSign className="h-4 w-4 shrink-0 text-brand-accent" />
               <a
                 href={siteConfig.instagramUrl}
                 target="_blank"

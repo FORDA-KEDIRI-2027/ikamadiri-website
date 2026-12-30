@@ -1,4 +1,4 @@
-import { Instagram, Mail } from "lucide-react";
+import { AtSign, Mail } from "lucide-react";
 import { siteConfig } from "@/data/site";
 
 export function ContactSection() {
@@ -23,7 +23,7 @@ export function ContactSection() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full bg-brand-accent px-5 py-2.5 text-sm font-bold text-slate-950 transition-opacity hover:opacity-90"
             >
-              <Instagram className="h-4 w-4" />
+              <AtSign className="h-4 w-4" />
               {siteConfig.instagramHandle}
             </a>
             <a
