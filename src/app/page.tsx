@@ -1,17 +1,6 @@
-import { AboutSection } from "@/components/sections/AboutSection";
-import { CampusInfoSection } from "@/components/sections/CampusInfoSection";
-import { ContactSection } from "@/components/sections/ContactSection";
-import { EventsSection } from "@/components/sections/EventsSection";
-import { HeroSection } from "@/components/sections/HeroSection";
+import { redirect } from "next/navigation";
 
+// Redirect landing page to /coming-soon until Project Officer finalizes page content.
 export default function HomePage() {
-  return (
-    <>
-      <HeroSection />
-      <AboutSection />
-      <EventsSection />
-      <CampusInfoSection />
-      <ContactSection />
-    </>
-  );
+  redirect("/coming-soon");
 }
