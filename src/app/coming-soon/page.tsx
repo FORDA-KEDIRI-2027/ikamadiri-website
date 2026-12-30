@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { AtSign, Mail, Sparkles } from "lucide-react";
+import { AtSign, Mail } from "lucide-react";
 import { PosterFrame } from "@/components/ui/PosterFrame";
 import { siteConfig } from "@/data/site";
 
@@ -12,11 +12,6 @@ export default function ComingSoonPage() {
   return (
     <PosterFrame badge={`${siteConfig.collaboration} × ${siteConfig.name}`}>
       <div className="flex flex-col items-center space-y-5">
-        <span className="inline-flex items-center gap-1.5 rounded-full border-2 border-brand-plum bg-brand-pink px-4 py-1 text-xs font-bold tracking-wide text-white shadow-[0_3px_0_var(--brand-plum)]">
-          <Sparkles className="h-3.5 w-3.5" />
-          {siteConfig.fullName}
-        </span>
-
         <h1 className="font-display text-5xl font-bold tracking-tight text-brand-gold drop-shadow-[0_6px_0_var(--brand-plum)] sm:text-7xl">
           COMING SOON!
         </h1>
