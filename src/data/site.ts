@@ -18,7 +18,7 @@ export interface HighlightItem {
 }
 
 export const siteConfig = {
-  name: "IKAMADIRI 2027",
+  name: "IKAMADIRI",
   fullName: "Ikatan Mahasiswa Kediri — ITS",
   collaboration: "INI LHO ITS! 2027",
   region: "Kediri",
@@ -27,10 +27,10 @@ export const siteConfig = {
     process.env.NEXT_PUBLIC_SITE_URL ?? "https://ikamadirixilits.vercel.app",
   tagline: "Menghubungkan Pelajar Kediri Menuju Kampus Pahlawan",
   description:
-    "Portal informasi resmi IKAMADIRI 2027 bersama INI LHO ITS! 2027 untuk mengenal Institut Teknologi Sepuluh Nopember (ITS) dan rangkaian acara di Kediri.",
+    "Portal informasi resmi IKAMADIRI bersama INI LHO ITS! 2027 untuk mengenal Institut Teknologi Sepuluh Nopember (ITS) dan rangkaian acara di Kediri.",
   instagramHandle: "@ikamadiri_its",
   instagramUrl: "https://www.instagram.com/ikamadiri_its/",
-  email: "ikamadiri.its@example.com",
+  email: "itsikamadirii@gmail.com",
 } as const;
 
 export const navLinks: NavLink[] = [
