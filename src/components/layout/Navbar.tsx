@@ -9,13 +9,13 @@ export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/90 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b-2 border-brand-plum/20 bg-brand-teal-dark/95 text-white backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
         <Link
           href="/"
-          className="flex items-center gap-2 font-bold tracking-tight text-slate-900"
+          className="flex items-center gap-2.5 font-display text-lg font-bold tracking-tight text-white"
         >
-          <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-brand-primary text-sm font-extrabold text-white">
+          <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg border-2 border-brand-plum bg-brand-gold text-sm font-extrabold text-brand-plum shadow-[0_2px_0_var(--brand-plum)]">
             IK
           </span>
           <span>{siteConfig.name}</span>
@@ -26,14 +26,14 @@ export function Navbar() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-slate-600 transition-colors hover:text-brand-primary"
+              className="text-sm font-medium text-white/85 transition-colors hover:text-brand-gold"
             >
               {link.label}
             </Link>
           ))}
           <Link
-            href="/#acara"
-            className="rounded-full bg-brand-primary px-4 py-2 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+            href="/coming-soon"
+            className="rounded-xl border-2 border-brand-plum bg-brand-pink px-4 py-1.5 text-sm font-bold text-white shadow-[0_3px_0_var(--brand-plum)] transition-transform hover:-translate-y-0.5"
           >
             Info ILITS 2027
           </Link>
@@ -42,7 +42,7 @@ export function Navbar() {
         <button
           type="button"
           onClick={() => setIsOpen((prev) => !prev)}
-          className="inline-flex items-center justify-center rounded-lg p-2 text-slate-700 hover:bg-slate-100 md:hidden"
+          className="inline-flex items-center justify-center rounded-lg p-2 text-white hover:bg-white/10 md:hidden"
           aria-label={isOpen ? "Tutup menu" : "Buka menu"}
           aria-expanded={isOpen}
         >
@@ -51,22 +51,22 @@ export function Navbar() {
       </div>
 
       {isOpen && (
-        <div className="border-t border-slate-200 bg-white px-4 py-4 md:hidden">
+        <div className="border-t border-white/15 bg-brand-teal-dark px-4 py-4 md:hidden">
           <nav className="flex flex-col gap-3">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 onClick={() => setIsOpen(false)}
-                className="rounded-md px-2 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-100"
+                className="rounded-md px-2 py-1.5 text-sm font-medium text-white/90 hover:bg-white/10"
               >
                 {link.label}
               </Link>
             ))}
             <Link
-              href="/#acara"
+              href="/coming-soon"
               onClick={() => setIsOpen(false)}
-              className="mt-1 inline-flex justify-center rounded-full bg-brand-primary px-4 py-2 text-sm font-semibold text-white"
+              className="mt-1 inline-flex justify-center rounded-xl border-2 border-brand-plum bg-brand-pink px-4 py-2 text-sm font-bold text-white shadow-[0_3px_0_var(--brand-plum)]"
             >
               Info ILITS 2027
             </Link>
