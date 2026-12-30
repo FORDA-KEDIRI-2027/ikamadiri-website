@@ -28,8 +28,8 @@ export const siteConfig = {
   tagline: "Menghubungkan Pelajar Kediri Menuju Kampus Pahlawan",
   description:
     "Portal informasi resmi IKAMADIRI 2027 bersama INI LHO ITS! 2027 untuk mengenal Institut Teknologi Sepuluh Nopember (ITS) dan rangkaian acara di Kediri.",
-  instagramHandle: "@ikamadiri.its",
-  instagramUrl: "https://instagram.com/",
+  instagramHandle: "@ikamadiri_its",
+  instagramUrl: "https://www.instagram.com/ikamadiri_its/",
   email: "ikamadiri.its@example.com",
 } as const;
 
