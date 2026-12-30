@@ -1,18 +1,31 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #0f172a;
-  --brand-primary: #1e3a8a;
-  --brand-accent: #f59e0b;
+  --background: #0f7e8a;
+  --foreground: #4a1230;
+  --brand-teal: #0f7e8a;
+  --brand-teal-dark: #0a5c66;
+  --brand-pink: #ec2b7a;
+  --brand-pink-soft: #fad4e4;
+  --brand-cream: #fffcf2;
+  --brand-gold: #facc15;
+  --brand-sky: #bae6fd;
+  --brand-plum: #5c1638;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --color-brand-primary: var(--brand-primary);
-  --color-brand-accent: var(--brand-accent);
+  --color-brand-teal: var(--brand-teal);
+  --color-brand-teal-dark: var(--brand-teal-dark);
+  --color-brand-pink: var(--brand-pink);
+  --color-brand-pink-soft: var(--brand-pink-soft);
+  --color-brand-cream: var(--brand-cream);
+  --color-brand-gold: var(--brand-gold);
+  --color-brand-sky: var(--brand-sky);
+  --color-brand-plum: var(--brand-plum);
   --font-sans: var(--font-geist-sans);
+  --font-display: var(--font-fredoka);
   --font-mono: var(--font-geist-mono);
 }
 
@@ -21,7 +34,16 @@ html {
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background: var(--brand-teal);
+  color: var(--brand-plum);
   font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+.ikamadiri-sunburst {
+  background-color: var(--brand-cream);
+  background-image: repeating-conic-gradient(
+    from -15deg at 50% 42%,
+    rgba(250, 212, 228, 0.55) 0deg 18deg,
+    rgba(255, 252, 242, 0.9) 18deg 36deg
+  );
 }
