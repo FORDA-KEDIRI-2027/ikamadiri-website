@@ -23,6 +23,8 @@ export const siteConfig = {
   collaboration: "INI LHO ITS! 2027",
   region: "Kediri",
   year: 2027,
+  siteUrl:
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://ikamadirixilits.vercel.app",
   tagline: "Menghubungkan Pelajar Kediri Menuju Kampus Pahlawan",
   description:
     "Portal informasi resmi IKAMADIRI 2027 bersama INI LHO ITS! 2027 untuk mengenal Institut Teknologi Sepuluh Nopember (ITS) dan rangkaian acara di Kediri.",
